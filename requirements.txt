@@ -1,0 +1,4 @@
+# No external packages needed — uses only Python stdlib
+# (urllib, json, base64, datetime are all built-in)
+# MongoDB is accessed via Atlas Data API (HTTP) — no pymongo needed
+# Cloudinary upload uses unsigned preset via HTTP — no SDK needed
